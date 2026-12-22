@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The MediaRTSP blob (TL/TR/BR rounded, BL square) for Android 13+ themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M26,78.4 L26,54 A24.4,24.4 0 0 1 50.4,29.6 L57.6,29.6 A24.4,24.4 0 0 1 82,54 A24.4,24.4 0 0 1 57.6,78.4 Z" />
+</vector>

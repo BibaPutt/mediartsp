@@ -1,0 +1,23 @@
+# Gradle / build output
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local machine config (SDK path, etc.)
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Heap dumps, editor backups, OS junk
+*.hprof
+*.og-backup
+.DS_Store
+Thumbs.db
