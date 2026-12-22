@@ -14,6 +14,8 @@ Pick a video on your phone and watch it on any RTSP client — VLC, mpv, ffplay,
 ![RTSP/1.0](https://img.shields.io/badge/Server-RTSP%2F1.0-343434)
 ![License GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue)
 
+**[Download the latest APK](https://github.com/BibaPutt/mediartsp/releases/latest)** — or build it yourself below.
+
 </div>
 
 ---
